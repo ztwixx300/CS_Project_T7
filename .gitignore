@@ -8,3 +8,15 @@ data/
 
 # Keep the data folder structure in the repo without committing any files
 !data/.gitkeep
+
+# Visual Studio files
+.vs/
+
+# Node dependencies
+build/
+
+# Python environment
+*.pyc
+
+# Backend virtual environment
+/ReactApp/backend/.venv/
