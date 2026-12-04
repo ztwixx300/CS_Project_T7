@@ -85,9 +85,9 @@ feature_cols = [
 ]
 
 # Select different years for different data sets without overlap
-train_mask = df_clean['year'].between(2015, 2023)
-val_mask = df_clean['year'] == 2024
-test_mask = df_clean['year'] == 2025
+train_mask = df_clean['year'] <= 2024
+val_mask = df_clean['year'] == 2025
+test_mask = df_clean['year'] == 2026
 
 X_train, y_train = (
     df_clean.loc[train_mask, feature_cols],
