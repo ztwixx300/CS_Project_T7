@@ -123,9 +123,9 @@ feature_cols = [
 df_clean = df.dropna(subset=feature_cols + ['PM25']).reset_index(drop=True)
 
 # Select different years for different data sets without overlap
-train_mask = df_clean['year'].between(2015, 2023)
-val_mask = df_clean['year'] == 2024
-test_mask = df_clean['year'] == 2025
+train_mask = df_clean['year'] <= 2024
+val_mask = df_clean['year'] == 2025
+test_mask = df_clean['year'] == 2026
 
 X_train, y_train = (
     df_clean.loc[train_mask, feature_cols],
