@@ -1,0 +1,380 @@
+postal_code,place_name,county_name,latitude,longitude
+75001,Addison,Dallas,32.96,-96.8385
+75002,Allen,Collin,33.0934,-96.6454
+75006,Carrollton,Dallas,32.9657,-96.8825
+75007,Carrollton,Denton,33.0033,-96.882
+75009,Celina,Collin,33.3103,-96.7673
+75010,Carrollton,Denton,33.0304,-96.8777
+75011,Carrollton,Dallas,32.9537,-96.8903
+75013,Allen,Collin,33.1186,-96.6773
+75014,Irving,Dallas,32.7673,-96.7776
+75015,Irving,Dallas,32.8987,-96.9722
+75016,Irving,Dallas,32.8987,-96.9722
+75017,Irving,Dallas,32.7673,-96.7776
+75019,Coppell,Dallas,32.9673,-96.9805
+75022,Flower Mound,Denton,33.0268,-97.1193
+75023,Plano,Collin,33.055,-96.7365
+75024,Plano,Collin,33.0752,-96.7843
+75025,Plano,Collin,33.0784,-96.7291
+75026,Plano,Collin,33.0198,-96.6989
+75027,Flower Mound,Denton,33.2074,-97.1163
+75028,Flower Mound,Denton,33.0383,-97.0745
+75029,Lewisville,Denton,33.0462,-96.9942
+75030,Rowlett,Dallas,32.9029,-96.5639
+75032,Rockwall,Rockwall,32.886,-96.4095
+75033,Frisco,Collin,33.2559,-96.8853
+75034,Frisco,Collin,33.1499,-96.8241
+75035,Frisco,Collin,33.1377,-96.7524
+75036,Frisco,Collin,33.1499,-96.8241
+75038,Irving,Dallas,32.8653,-96.9905
+75039,Irving,Dallas,32.8697,-96.9389
+75040,Garland,Dallas,32.9227,-96.6248
+75041,Garland,Dallas,32.8794,-96.6411
+75042,Garland,Dallas,32.9185,-96.6775
+75043,Garland,Dallas,32.8565,-96.5999
+75044,Garland,Dallas,32.9522,-96.6654
+75045,Garland,Dallas,32.9137,-96.6271
+75046,Garland,Dallas,32.9126,-96.6389
+75047,Garland,Dallas,32.9126,-96.6389
+75048,Sachse,Dallas,32.9643,-96.6012
+75049,Garland,Dallas,32.9126,-96.6389
+75050,Grand Prairie,Dallas,32.7649,-97.0112
+75051,Grand Prairie,Dallas,32.7115,-97.0069
+75052,Grand Prairie,Dallas,32.6605,-97.0311
+75053,Grand Prairie,Dallas,32.746,-96.9978
+75054,Grand Prairie,Dallas,32.5907,-97.0405
+75056,The Colony,Denton,33.094,-96.8836
+75057,Lewisville,Denton,33.0532,-96.9999
+75059,Irving,Dallas,32.8023,-96.9597
+75060,Irving,Dallas,32.8023,-96.9597
+75061,Irving,Dallas,32.8267,-96.9633
+75062,Irving,Dallas,32.8479,-96.974
+75063,Irving,Dallas,32.9247,-96.9598
+75064,Irving,Dallas,32.9247,-96.9598
+75065,Lake Dallas,Denton,33.1219,-97.0237
+75067,Lewisville,Denton,33.0198,-96.9925
+75068,Little Elm,Denton,33.1768,-96.9583
+75069,Mckinney,Collin,33.1976,-96.6153
+75070,Mckinney,Collin,33.1976,-96.6153
+75071,Mckinney,Collin,33.1976,-96.6153
+75072,Mckinney,Collin,33.1976,-96.6153
+75074,Plano,Collin,33.0277,-96.6777
+75075,Plano,Collin,33.025,-96.7397
+75077,Lewisville,Denton,33.0775,-97.0704
+75078,Prosper,Collin,33.2362,-96.7954
+75080,Richardson,Dallas,32.966,-96.7452
+75081,Richardson,Dallas,32.9462,-96.7058
+75082,Richardson,Dallas,32.9865,-96.686
+75083,Richardson,Dallas,32.7673,-96.7776
+75085,Richardson,Dallas,32.7673,-96.7776
+75086,Plano,Collin,33.0198,-96.6989
+75087,Rockwall,Rockwall,32.9492,-96.4418
+75088,Rowlett,Dallas,32.9031,-96.5472
+75089,Rowlett,Dallas,32.9346,-96.5544
+75093,Plano,Collin,33.0299,-96.7889
+75094,Plano,Collin,33.0148,-96.6189
+75097,Weston,Collin,33.3512,-96.6646
+75098,Wylie,Dallas,33.0041,-96.5394
+75099,Coppell,Dallas,32.9546,-97.015
+75101,Bardwell,Ellis,32.2731,-96.703
+75104,Cedar Hill,Dallas,32.5885,-96.9438
+75106,Cedar Hill,Dallas,32.5885,-96.9561
+75114,Crandall,Kaufman,32.6279,-96.4558
+75115,Desoto,Dallas,32.6041,-96.8653
+75116,Duncanville,Dallas,32.6587,-96.9114
+75118,Elmo,Kaufman,32.5996,-96.3027
+75119,Ennis,Ellis,32.3321,-96.6224
+75120,Ennis,Ellis,32.3347,-96.6335
+75121,Copeville,Collin,33.0875,-96.4186
+75123,Desoto,Dallas,32.5899,-96.8569
+75125,Ferris,Ellis,32.5223,-96.6643
+75126,Forney,Kaufman,32.7491,-96.4598
+75132,Fate,Rockwall,32.9415,-96.3814
+75134,Lancaster,Dallas,32.6161,-96.783
+75137,Duncanville,Dallas,32.6347,-96.9113
+75138,Duncanville,Dallas,32.7673,-96.7776
+75141,Hutchins,Dallas,32.6396,-96.707
+75142,Kaufman,Kaufman,32.546,-96.2852
+75146,Lancaster,Dallas,32.5914,-96.7728
+75147,Mabank,Kaufman,32.3685,-96.0685
+75149,Mesquite,Dallas,32.7678,-96.6082
+75150,Mesquite,Dallas,32.8154,-96.6307
+75152,Palmer,Ellis,32.4387,-96.6794
+75154,Red Oak,Ellis,32.5185,-96.8071
+75155,Rice,Ellis,32.2258,-96.4606
+75156,Mabank,Kaufman,32.2972,-96.1184
+75157,Rosser,Kaufman,32.4626,-96.4533
+75158,Scurry,Kaufman,32.4818,-96.3925
+75159,Seagoville,Dallas,32.6525,-96.558
+75160,Terrell,Kaufman,32.7515,-96.2831
+75161,Terrell,Kaufman,32.7332,-96.195
+75164,Josephine,Collin,33.0612,-96.3072
+75165,Waxahachie,Ellis,32.3808,-96.8374
+75166,Lavon,Collin,33.0139,-96.4377
+75167,Waxahachie,Ellis,32.3773,-96.9162
+75168,Waxahachie,Ellis,32.3749,-96.7166
+75172,Wilmer,Dallas,32.5981,-96.6838
+75173,Nevada,Collin,33.0593,-96.3877
+75180,Balch Springs,Dallas,32.7287,-96.6228
+75181,Mesquite,Dallas,32.7272,-96.5669
+75182,Sunnyvale,Dallas,32.797,-96.5616
+75185,Mesquite,Dallas,32.7403,-96.5618
+75187,Mesquite,Dallas,32.7673,-96.7776
+75189,Royse City,Rockwall,32.9628,-96.3648
+75201,Dallas,Dallas,32.7904,-96.8044
+75202,Dallas,Dallas,32.7781,-96.8054
+75203,Dallas,Dallas,32.746,-96.807
+75204,Dallas,Dallas,32.8038,-96.7851
+75205,Dallas,Dallas,32.826,-96.7843
+75206,Dallas,Dallas,32.831,-96.7692
+75207,Dallas,Dallas,32.7939,-96.8319
+75208,Dallas,Dallas,32.7492,-96.8389
+75209,Dallas,Dallas,32.8456,-96.826
+75210,Dallas,Dallas,32.7699,-96.743
+75211,Dallas,Dallas,32.7319,-96.9057
+75212,Dallas,Dallas,32.7829,-96.8714
+75214,Dallas,Dallas,32.8248,-96.7498
+75215,Dallas,Dallas,32.7582,-96.7623
+75216,Dallas,Dallas,32.7086,-96.7955
+75217,Dallas,Dallas,32.7244,-96.6755
+75218,Dallas,Dallas,32.8463,-96.6972
+75219,Dallas,Dallas,32.8132,-96.8142
+75220,Dallas,Dallas,32.8681,-96.8622
+75221,Dallas,Dallas,32.8147,-96.7877
+75222,Dallas,Dallas,32.7673,-96.7776
+75223,Dallas,Dallas,32.7942,-96.7475
+75224,Dallas,Dallas,32.7114,-96.8387
+75225,Dallas,Dallas,32.8628,-96.7918
+75226,Dallas,Dallas,32.7887,-96.7676
+75227,Dallas,Dallas,32.7672,-96.6836
+75228,Dallas,Dallas,32.825,-96.6784
+75229,Dallas,Dallas,32.8958,-96.8588
+75230,Dallas,Dallas,32.8999,-96.7897
+75231,Dallas,Dallas,32.8756,-96.7495
+75232,Dallas,Dallas,32.6647,-96.8384
+75233,Dallas,Dallas,32.7046,-96.8725
+75234,Dallas,Dallas,32.9245,-96.8938
+75235,Dallas,Dallas,32.8252,-96.8388
+75236,Dallas,Dallas,32.69,-96.9177
+75237,Dallas,Dallas,32.659,-96.8765
+75238,Dallas,Dallas,32.877,-96.708
+75240,Dallas,Dallas,32.9374,-96.7872
+75241,Dallas,Dallas,32.6722,-96.7774
+75242,Dallas,Dallas,32.7673,-96.7776
+75243,Dallas,Dallas,32.9103,-96.7285
+75244,Dallas,Dallas,32.9322,-96.8353
+75246,Dallas,Dallas,32.7948,-96.7697
+75247,Dallas,Dallas,32.8152,-96.8703
+75248,Dallas,Dallas,32.9682,-96.7942
+75249,Dallas,Dallas,32.636,-96.9493
+75250,Dallas,Dallas,32.7673,-96.7776
+75251,Dallas,Dallas,32.9189,-96.7751
+75252,Dallas,Dallas,32.9968,-96.7921
+75253,Dallas,Dallas,32.6833,-96.5964
+75254,Dallas,Dallas,32.9503,-96.819
+75260,Dallas,Dallas,32.7673,-96.7776
+75261,Dallas,Dallas,32.7673,-96.7776
+75262,Dallas,Dallas,32.7673,-96.7776
+75263,Dallas,Dallas,32.7673,-96.7776
+75264,Dallas,Dallas,32.7673,-96.7776
+75265,Dallas,Dallas,32.7673,-96.7776
+75266,Dallas,Dallas,32.7673,-96.7776
+75267,Dallas,Dallas,32.7673,-96.7776
+75270,Dallas,Dallas,32.7813,-96.8019
+75275,Dallas,Dallas,32.7673,-96.7776
+75277,Dallas,Dallas,32.7673,-96.7776
+75283,Dallas,Dallas,32.7673,-96.7776
+75284,Dallas,Dallas,32.7673,-96.7776
+75285,Dallas,Dallas,32.7673,-96.7776
+75287,Dallas,Dallas,33.0005,-96.8314
+75301,Dallas,Dallas,32.7673,-96.7776
+75303,Dallas,Dallas,32.7673,-96.7776
+75312,Dallas,Dallas,32.7673,-96.7776
+75313,Dallas,Dallas,32.7673,-96.7776
+75315,Dallas,Dallas,32.7673,-96.7776
+75320,Dallas,Dallas,32.7673,-96.7776
+75326,Dallas,Dallas,32.7673,-96.7776
+75336,Dallas,Dallas,32.7673,-96.7776
+75339,Dallas,Dallas,32.7673,-96.7776
+75342,Dallas,Dallas,32.7673,-96.7776
+75354,Dallas,Dallas,32.7673,-96.7776
+75355,Dallas,Dallas,32.7673,-96.7776
+75356,Dallas,Dallas,32.7673,-96.7776
+75357,Dallas,Dallas,32.7673,-96.7776
+75358,Dallas,Dallas,32.7942,-96.7652
+75359,Dallas,Dallas,32.7673,-96.7776
+75360,Dallas,Dallas,32.7673,-96.7776
+75367,Dallas,Dallas,32.7673,-96.7776
+75368,Dallas,Dallas,32.7673,-96.7776
+75370,Dallas,Dallas,32.7673,-96.7776
+75371,Dallas,Dallas,32.7673,-96.7776
+75372,Dallas,Dallas,32.7673,-96.7776
+75373,Dallas,Dallas,32.7673,-96.7776
+75374,Dallas,Dallas,32.7673,-96.7776
+75376,Dallas,Dallas,32.7673,-96.7776
+75378,Dallas,Dallas,32.7673,-96.7776
+75379,Dallas,Dallas,32.7673,-96.7776
+75380,Dallas,Dallas,32.7673,-96.7776
+75381,Dallas,Dallas,32.7673,-96.7776
+75382,Dallas,Dallas,32.7673,-96.7776
+75389,Dallas,Dallas,32.7673,-96.7776
+75390,Dallas,Dallas,32.7673,-96.7776
+75391,Dallas,Dallas,32.7673,-96.7776
+75392,Dallas,Dallas,32.7673,-96.7776
+75393,Dallas,Dallas,32.7673,-96.7776
+75394,Dallas,Dallas,32.7673,-96.7776
+75395,Dallas,Dallas,32.7673,-96.7776
+75397,Dallas,Dallas,32.7673,-96.7776
+75398,Dallas,Dallas,32.7673,-96.7776
+75407,Princeton,Collin,33.1555,-96.4981
+75409,Anna,Collin,33.3445,-96.5639
+75424,Blue Ridge,Collin,33.3061,-96.3901
+75442,Farmersville,Collin,33.1659,-96.3686
+75454,Melissa,Collin,33.2841,-96.574
+75485,Westminster,Collin,33.3627,-96.4635
+76001,Arlington,Tarrant,32.6289,-97.1517
+76002,Arlington,Tarrant,32.6255,-97.0784
+76003,Arlington,Tarrant,32.7417,-97.2253
+76004,Arlington,Tarrant,32.7357,-97.1081
+76005,Arlington,Tarrant,32.7714,-97.2915
+76006,Arlington,Tarrant,32.7785,-97.0834
+76007,Arlington,Tarrant,32.7714,-97.2915
+76008,Aledo,Parker,32.7004,-97.6039
+76009,Alvarado,Johnson,32.4395,-97.213
+76010,Arlington,Tarrant,32.7204,-97.0826
+76011,Arlington,Tarrant,32.7582,-97.1003
+76012,Arlington,Tarrant,32.754,-97.1348
+76013,Arlington,Tarrant,32.7199,-97.1442
+76014,Arlington,Tarrant,32.6954,-97.0876
+76015,Arlington,Tarrant,32.6931,-97.1347
+76016,Arlington,Tarrant,32.6889,-97.1905
+76017,Arlington,Tarrant,32.6555,-97.1599
+76018,Arlington,Tarrant,32.6548,-97.092
+76019,Arlington,Tarrant,32.7357,-97.1081
+76020,Azle,Tarrant,32.9035,-97.5412
+76021,Bedford,Tarrant,32.8536,-97.1358
+76022,Bedford,Tarrant,32.8297,-97.1454
+76023,Boyd,Wise,33.0594,-97.5868
+76028,Burleson,Johnson,32.5316,-97.309
+76031,Cleburne,Johnson,32.3485,-97.3311
+76033,Cleburne,Johnson,32.3509,-97.4103
+76034,Colleyville,Tarrant,32.8872,-97.146
+76036,Crowley,Tarrant,32.5814,-97.3703
+76039,Euless,Tarrant,32.8582,-97.0832
+76040,Euless,Tarrant,32.8264,-97.0972
+76041,Forreston,Ellis,32.2486,-96.8232
+76044,Godley,Johnson,32.4282,-97.5349
+76050,Grandview,Johnson,32.2704,-97.1792
+76051,Grapevine,Tarrant,32.9328,-97.0808
+76052,Haslet,Tarrant,32.9557,-97.3372
+76053,Hurst,Tarrant,32.8211,-97.1756
+76054,Hurst,Tarrant,32.8558,-97.1755
+76058,Joshua,Johnson,32.4663,-97.4011
+76059,Keene,Johnson,32.3937,-97.3287
+76060,Kennedale,Tarrant,32.6432,-97.2139
+76061,Lillian,Johnson,32.5065,-97.1875
+76063,Mansfield,Tarrant,32.5773,-97.1416
+76064,Maypearl,Ellis,32.2993,-97.0271
+76065,Midlothian,Ellis,32.4757,-96.9936
+76066,Millsap,Parker,32.7457,-97.9561
+76071,Newark,Wise,33.007,-97.4923
+76073,Paradise,Wise,33.0826,-97.6974
+76078,Rhome,Wise,33.054,-97.4817
+76082,Springtown,Parker,32.966,-97.6836
+76084,Venus,Johnson,32.433,-97.1087
+76085,Weatherford,Parker,32.7676,-97.7516
+76086,Weatherford,Parker,32.7549,-97.7899
+76087,Weatherford,Parker,32.7495,-97.6894
+76088,Weatherford,Parker,32.8478,-97.8606
+76092,Southlake,Tarrant,32.9485,-97.1524
+76093,Rio Vista,Johnson,32.2532,-97.3678
+76094,Arlington,Tarrant,32.7714,-97.2915
+76095,Bedford,Tarrant,32.844,-97.1431
+76096,Arlington,Tarrant,32.7714,-97.2915
+76097,Burleson,Johnson,32.5421,-97.3208
+76098,Azle,Parker,32.8957,-97.5636
+76099,Grapevine,Tarrant,32.9343,-97.0781
+76101,Fort Worth,Tarrant,32.7714,-97.2915
+76102,Fort Worth,Tarrant,32.7589,-97.328
+76103,Fort Worth,Tarrant,32.747,-97.2604
+76104,Fort Worth,Tarrant,32.7256,-97.3184
+76105,Fort Worth,Tarrant,32.7233,-97.269
+76106,Fort Worth,Tarrant,32.7968,-97.356
+76107,Fort Worth,Tarrant,32.7392,-97.3852
+76108,Fort Worth,Tarrant,32.7822,-97.4969
+76109,Fort Worth,Tarrant,32.7002,-97.3789
+76110,Fort Worth,Tarrant,32.7065,-97.3375
+76111,Fort Worth,Tarrant,32.7824,-97.3003
+76112,Fort Worth,Tarrant,32.7493,-97.2181
+76113,Fort Worth,Tarrant,32.7714,-97.2915
+76114,Fort Worth,Tarrant,32.7796,-97.3928
+76115,Fort Worth,Tarrant,32.6796,-97.3336
+76116,Fort Worth,Tarrant,32.723,-97.4483
+76117,Haltom City,Tarrant,32.8087,-97.2709
+76118,Fort Worth,Tarrant,32.8013,-97.1952
+76119,Fort Worth,Tarrant,32.6914,-97.2675
+76120,Fort Worth,Tarrant,32.7639,-97.1781
+76121,Fort Worth,Tarrant,32.7714,-97.2915
+76122,Fort Worth,Tarrant,32.7714,-97.2915
+76123,Fort Worth,Tarrant,32.6254,-97.3658
+76124,Fort Worth,Tarrant,32.7714,-97.2915
+76126,Fort Worth,Tarrant,32.64,-97.5448
+76127,Naval Air Station Jrb,Tarrant,32.7254,-97.3208
+76129,Fort Worth,Tarrant,32.7714,-97.2915
+76130,Fort Worth,Tarrant,32.7714,-97.2915
+76131,Fort Worth,Tarrant,32.8632,-97.3377
+76132,Fort Worth,Tarrant,32.6711,-97.4056
+76133,Fort Worth,Tarrant,32.6526,-97.3758
+76134,Fort Worth,Tarrant,32.6469,-97.3325
+76135,Fort Worth,Tarrant,32.8248,-97.4519
+76136,Fort Worth,Tarrant,32.7714,-97.2915
+76137,Fort Worth,Tarrant,32.8664,-97.2891
+76140,Fort Worth,Tarrant,32.6192,-97.2735
+76147,Fort Worth,Tarrant,32.7714,-97.2915
+76148,Fort Worth,Tarrant,32.8621,-97.2508
+76150,Fort Worth,Tarrant,32.7714,-97.2915
+76155,Fort Worth,Tarrant,32.8247,-97.0503
+76161,Fort Worth,Tarrant,32.7714,-97.2915
+76162,Fort Worth,Tarrant,32.7714,-97.2915
+76163,Fort Worth,Tarrant,32.7714,-97.2915
+76164,Fort Worth,Tarrant,32.7811,-97.3546
+76166,Fort Worth,Tarrant,32.7539,-97.3362
+76177,Fort Worth,Tarrant,32.9448,-97.3124
+76179,Fort Worth,Tarrant,32.9074,-97.4257
+76180,North Richland Hills,Tarrant,32.84,-97.225
+76181,Fort Worth,Tarrant,32.7714,-97.2915
+76182,North Richland Hills,Tarrant,32.8828,-97.2098
+76185,Fort Worth,Tarrant,32.7714,-97.2915
+76190,Fort Worth,Tarrant,32.7423,-97.3315
+76191,Fort Worth,Tarrant,32.7714,-97.2915
+76192,Fort Worth,Tarrant,32.7714,-97.2915
+76193,Fort Worth,Tarrant,32.7714,-97.2915
+76195,Fort Worth,Tarrant,32.7254,-97.3208
+76196,Fort Worth,Tarrant,32.7714,-97.2915
+76197,Fort Worth,Tarrant,32.7714,-97.2915
+76198,Fort Worth,Tarrant,32.7714,-97.2915
+76199,Fort Worth,Tarrant,32.7714,-97.2915
+76201,Denton,Denton,33.2289,-97.1314
+76202,Denton,Denton,33.2255,-97.1085
+76203,Denton,Denton,33.2148,-97.1331
+76204,Denton,Denton,33.2074,-97.1163
+76205,Denton,Denton,33.1903,-97.1282
+76206,Denton,Denton,33.1694,-97.1506
+76207,Denton,Denton,33.2285,-97.1813
+76208,Denton,Denton,33.2117,-97.0612
+76209,Denton,Denton,33.2346,-97.1131
+76210,Denton,Denton,33.1428,-97.0727
+76225,Alvord,Wise,33.3698,-97.6885
+76226,Argyle,Denton,33.1062,-97.16
+76227,Aubrey,Denton,33.292,-96.9879
+76234,Decatur,Wise,33.2351,-97.574
+76244,Keller,Tarrant,32.931,-97.2843
+76246,Greenwood,Wise,33.407,-97.4716
+76247,Justin,Denton,33.0734,-97.3093
+76248,Keller,Tarrant,32.9276,-97.2489
+76249,Krum,Denton,33.2734,-97.2675
+76258,Pilot Point,Denton,33.371,-96.9446
+76259,Ponder,Denton,33.1774,-97.2848
+76262,Roanoke,Denton,33.0211,-97.2127
+76266,Sanger,Denton,33.3563,-97.1814
+76267,Slidell,Wise,33.378,-97.3922
