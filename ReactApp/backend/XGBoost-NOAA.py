@@ -6,11 +6,17 @@ import xgboost as xgb
 import optuna 
 
 # Load and clean Climate Data
-climate_files = sorted(glob.glob('ClimateData/ArlingtonClimateData*.csv'))
-df_climate = pd.concat([pd.read_csv(f) for f in climate_files], ignore_index=True)
+# Load and clean Climate Data
+df_climate = pd.read_csv('data/climate_metro_avg.csv', usecols=['DATE', 'TMAX', 'TMIN', 'PRCP'])
+df_climate = df_climate.rename(columns={
+    'DATE': 'Date',
+    'TMAX': 'HighºF',
+    'TMIN': 'LowºF',
+    'PRCP': 'Precip.inch',
+})
+
 df_climate['Date'] = pd.to_datetime(df_climate['Date'], format='mixed')
 df_climate = df_climate.drop_duplicates(subset=['Date'])
-
 # Load and clean NOAA wind data
 df_noaa = pd.read_csv('data/NOAA_daily_avg.csv')
 df_noaa['Date'] = pd.to_datetime(df_noaa['Date'], format ='mixed')
@@ -21,8 +27,9 @@ for col in noaa_cols:
     df_noaa[col] = pd.to_numeric(df_noaa[col], errors='coerce')
 
 # Turn #DIV/0 into NaN
-for col in ['HighºF', 'LowºF', 'Average temp', 'Precip.inch']:
+for col in ['HighºF', 'LowºF', 'Precip.inch']:
     df_climate[col] = pd.to_numeric(df_climate[col], errors='coerce')
+df_climate['Average temp'] = (df_climate['HighºF'] + df_climate['LowºF']) / 2
 
 # Set Date index 
 df_climate = df_climate.set_index('Date').asfreq('D')
@@ -37,7 +44,7 @@ df_noaa[noaa_cols] = df_noaa[noaa_cols].interpolate(method='time', limit=3)
 
 # Create rain binary feature
 df_climate['Precip.inch'] = df_climate['Precip.inch'].fillna(0)
-df_climate['is_raining'] = (df_climate['Precip.inch'] > 0).astype(int) 
+df_climate['is_raining'] = (df_climate['Precip.inch'] > 0.118).astype(int)
 
 # Load and clean AQI Data
 aqi_files = sorted(glob.glob('data/aqidaily*.csv'))
@@ -53,7 +60,7 @@ df = pd.merge(df_aqi, df_climate, left_index=True, right_index=True, how='inner'
 df = pd.merge(df, df_noaa, left_index=True, right_index=True, how="inner")
 
 df = df.reset_index()
-print("Climate files found:", climate_files)
+
 print("AQI files found:", aqi_files)
 # Cyclic time features 
 df['year'] = df['Date'].dt.year
@@ -123,9 +130,9 @@ feature_cols = [
 df_clean = df.dropna(subset=feature_cols + ['PM25']).reset_index(drop=True)
 
 # Select different years for different data sets without overlap
-train_mask = df_clean['year'] <= 2024
-val_mask = df_clean['year'] == 2025
-test_mask = df_clean['year'] == 2026
+train_mask = df_clean['year'].between(2015, 2023)
+val_mask = df_clean['year'] == 2024
+test_mask = df_clean['year'] == 2025
 
 X_train, y_train = (
     df_clean.loc[train_mask, feature_cols],
@@ -194,6 +201,7 @@ final_model = xgb.train(
 )
 # Results
 preds = final_model.predict(dtest)
+final_model.save_model("xgb_results.json")
 print(f'Test R²:   {r2_score(y_test, preds):.4f}')
 print(f'Test MAE:  {mean_absolute_error(y_test, preds):.2f} AQI points')
 print(f'Test RMSE: {np.sqrt(mean_squared_error(y_test, preds)):.2f} AQI points')

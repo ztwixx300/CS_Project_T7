@@ -13,7 +13,7 @@ from functools import lru_cache
 HERE = Path(__file__).resolve().parent
 _ZIPS = pd.read_csv(Path(__file__).parent / "dfw_zips.csv", dtype={"postal_code": str}).set_index("postal_code")
 CSV_PATH = HERE / "DFWForecastHistory.csv"
-MODEL_PATH = HERE / "pm25_xgb.json"
+MODEL_PATH = HERE / "xgb_results.json"
 AQI_DAILY_PATH = HERE / "data" / "aqidaily2025.csv"
 
 
@@ -63,6 +63,7 @@ def loadHistorical():
         "wind_speed": d["wind_speed_avg"],
         "humidity": d["humidity_avg"],
         "wind_dir": d["wind_dir_avg"],
+        "pressure":d["pressure_avg"],
         **{p: pd.to_numeric(d[p], errors="coerce") for p in OTHER_POLLUTANTS if p in d.columns},
     })
 
@@ -84,7 +85,7 @@ def feature_cols(pm25_hist, w, target_day, historical_day, feature_names):
         "HighºF": r["HighºF"],
         "LowºF": r["LowºF"],
         "Precip.inch": r["Precip.inch"],
-        "is_raining": int(r["Precip.inch"] > 0),
+        "is_raining": int(r["Precip.inch"] > .118),
         "high_lag1": p["HighºF"],
         "low_lag1": p["LowºF"],
         "wind_speed": r["wind_speed"],
@@ -93,6 +94,10 @@ def feature_cols(pm25_hist, w, target_day, historical_day, feature_names):
         "wind_cos": np.cos(np.radians(r["wind_dir"])),
         "wind_speed_lag1": p["wind_speed"],
         "humidity_lag1": p["humidity"],
+        "pressure":r["pressure"],
+        "pressure_lag1":p["pressure"],
+        "pressure_change":r["pressure"]-p["pressure"],
+
     }
     return pd.DataFrame([x])[feature_names]
 
