@@ -24,7 +24,7 @@ function AQIBar({ date, aqi, category, color, max = 500 }) {
                     '& .MuiLinearProgress-bar': { backgroundColor: color },
                 }}
             />
-
+          
             {/* labels under the bar: 0, current value at the end of the fill, max */}
             <Box sx={{ position: 'relative', height: 28, mt: 0.5 }}>
                 {pct > 10 && (
@@ -40,6 +40,7 @@ function AQIBar({ date, aqi, category, color, max = 500 }) {
                     <Typography variant="body2" sx={{ position: 'absolute', right: 0 }}>{max}</Typography>
                 )}
             </Box>
+            <p>*Results are estimates*</p>
         </Box>
     );
 }
